@@ -1,0 +1,3 @@
+[workspace]
+members = ["extensions/versions"]
+resolver = "3"

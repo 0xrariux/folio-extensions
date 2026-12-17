@@ -1,0 +1,10 @@
+/target/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.folio

@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "id": "org.folio.versions",
+  "name": "Versions",
+  "version": "1.1.0",
+  "author": "Folio",
+  "description": "Review local projects and dependencies, compare tracked versions with GitHub releases, tags and commits, and copy an update prompt for each affected project.",
+  "folio": ">=0.17.0, <1.0.0",
+  "api": 1,
+  "runtime": "versions",
+  "data_version": 1,
+  "permissions": ["storage", "repositories", "local-tools", "github"],
+  "configuration": {
+    "suggestions": [
+      "rust",
+      "turso",
+      "rune",
+      "miden",
+      "project:wrong-nebula/sculta",
+      "project:rokartur/rscode"
+    ],
+    "cargo": {
+      "anomalyco/rune": ["rune", "rune-kit"],
+      "tursodatabase/turso": ["turso", "turso_core", "turso_sdk_kit"],
+      "0xmiden/rust-sdk": ["miden", "miden-client", "miden-sdk", "miden-client-proto", "miden-client-sqlite-store"],
+      "0xmiden/protocol": ["miden-protocol", "miden-objects", "miden-standards", "miden-tx", "miden-testing", "miden-lib"],
+      "0xmiden/miden-vm": ["miden-vm", "miden-core", "miden-assembly", "miden-processor", "miden-prover", "miden-verifier"],
+      "0xmiden/crypto": ["miden-crypto"],
+      "0xmiden/node": ["miden-node", "miden-node-proto", "miden-node-proto-build"]
+    }
+  }
+}

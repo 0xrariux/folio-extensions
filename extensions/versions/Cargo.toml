@@ -1,0 +1,19 @@
+[package]
+name = "folio-versions"
+version = "1.1.0"
+edition = "2024"
+license = "MIT"
+description = "Read-only project and dependency tracking for Folio"
+repository = "https://github.com/0xrariux/folio-extensions"
+publish = false
+
+[dependencies]
+anyhow = "1"
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "rustls"] }
+semver = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = { version = "1", default-features = false, features = ["std", "parse", "serde"] }
+
+[dev-dependencies]
+tempfile = "3"
